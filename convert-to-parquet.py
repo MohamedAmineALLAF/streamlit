@@ -60,8 +60,8 @@ def convert_csv_to_parquet(csv_path, parquet_path):
 
 if __name__ == "__main__":
     # Adjust these paths based on your setup
-    csv_file = os.path.join(os.path.dirname(__file__), "All.csv")
-    parquet_file = os.path.join(os.path.dirname(__file__), "All.parquet")
+    csv_file = os.path.join(os.path.dirname(__file__), "final.csv")
+    parquet_file = os.path.join(os.path.dirname(__file__), "final.parquet")
     
     if not os.path.exists(csv_file):
         print(f"[v0] CSV file not found at {csv_file}")

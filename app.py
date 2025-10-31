@@ -8,8 +8,8 @@ st.set_page_config(page_title="Analyse Flux Marjane", layout="wide")
 # Titre principal
 st.title("📦 Analyse des Flux Marjane par Mois et Destination")
 
-parquet_path = os.path.join(os.path.dirname(__file__), "All.parquet")
-csv_path = os.path.join(os.path.dirname(__file__), "All.csv")
+parquet_path = os.path.join(os.path.dirname(__file__), "final.parquet")
+csv_path = os.path.join(os.path.dirname(__file__), "final.csv")
 
 @st.cache_data(show_spinner=False)
 def load_and_prepare_data(data_path):
@@ -90,7 +90,7 @@ if os.path.exists(data_file):
         st.error(f"Erreur lors du traitement du fichier: {e}")
 
 else:
-    st.error("❌ Les fichiers All.parquet ou All.csv sont introuvables.")
-    st.info("1. Placez votre fichier All.csv dans le même dossier que cette application")
-    st.info("2. Exécutez le script scripts/convert_csv_to_parquet.py pour générer All.parquet")
+    st.error("❌ Les fichiers final.parquet ou final.csv sont introuvables.")
+    st.info("1. Placez votre fichier final.csv dans le même dossier que cette application")
+    st.info("2. Exécutez le script scripts/convert_csv_to_parquet.py pour générer final.parquet")
     st.info("3. Rechargez cette page")
